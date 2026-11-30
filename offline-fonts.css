@@ -1,0 +1,45 @@
+/* Self-hosted stand-ins for the original Adobe Typekit faces, so the site
+   makes zero network requests. The CSS aliases keep the app's font stacks
+   unchanged: mrs-eaves (body serif) and parfumerie-script (display script). */
+
+@font-face {
+  font-family: "mrs-eaves";
+  font-style: normal;
+  font-weight: 400 800;
+  font-display: swap;
+  src: url("fonts/eb-garamond-normal.woff2") format("woff2");
+}
+@font-face {
+  font-family: "mrs-eaves";
+  font-style: italic;
+  font-weight: 400 800;
+  font-display: swap;
+  src: url("fonts/eb-garamond-italic.woff2") format("woff2");
+}
+@font-face {
+  font-family: "parfumerie-script";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("fonts/great-vibes-normal.woff2") format("woff2");
+}
+
+/* Hero "to be held at" overlay – matched to the type baked into the hero video. */
+@font-face {
+  font-family: "hero-caps";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("fonts/libre-baskerville-regular.woff") format("woff");
+}
+@font-face {
+  font-family: "hero-script";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("fonts/pinyon-script-regular.woff") format("woff");
+}
+
+html {
+  background: #f7f3ec;
+}
